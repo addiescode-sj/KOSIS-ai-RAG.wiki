@@ -4,9 +4,7 @@
 
 The **96.1-second real-screen recording** shows a 0–4 s introduction, the FastAPI + Next.js chatbot (4–48.7 s), the L1 evaluation dashboard (48.7–68.2 s), and a separate Jaeger evaluation trace (68.2–96.1 s). The video is silent. Chatbot setup and result viewing play at 1.5×; the response wait plays at 2×. [Open or download the MP4](https://raw.githubusercontent.com/wiki/addiescode-sj/KOSIS-ai-RAG/assets/rag-demo.mp4)
 
-<video controls width="960" src="https://raw.githubusercontent.com/wiki/addiescode-sj/KOSIS-ai-RAG/assets/rag-demo.mp4"></video>
-
-If this wiki view does not display the player, use the direct MP4 link above.
+GitHub Wiki may not display an inline video player. Open the MP4 link above to play or download the recording.
 
 ## 1. Chatbot PoC
 

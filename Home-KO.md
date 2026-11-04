@@ -4,14 +4,14 @@
 
 **문제 정의:** 이 프로젝트가 다루는 KOSIS 통계표는 2,364개입니다. 사용자는 질문은 알지만 표 이름, 기간, 분류, ID는 모를 수 있습니다. 표를 잘못 고르면 이후 수치 계산이 정확해도 답이 틀립니다. 실전 2는 [실전 1의 주어진 표 수치 계산](https://github.com/addiescode-sj/KOSIS-ai-nlp-summary/wiki)과 향후 통합 대화 서비스 사이에 놓일 **통계표 찾기** 단계입니다.
 
-**만든 것:** 메타데이터 기반 RAG 통계표 안내, FastAPI + Next.js 챗봇 PoC, 검색 골든셋, L0~L4 계층 평가, LangGraph/OpenTelemetry/Jaeger 추적입니다. 기본 검색 경로는 dense·BM25 결합, 질문 조건에 따른 순위 조정, 학습된 1차 리랭커를 사용합니다. 2차 LLM 리랭커는 지연이 커서 선택 기능으로 둡니다. [구조](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Overview-KO) · [측정 결과](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Evaluation-KO)
+**만든 것:** 메타데이터 기반 RAG 통계표 안내, FastAPI + Next.js 챗봇 PoC, 검색 골든셋, L0–L4 계층 평가, LangGraph/OpenTelemetry/Jaeger 추적입니다. 기본 검색 경로는 dense·BM25 결합, 질문 조건에 따른 순위 조정, 학습된 1차 리랭커를 사용합니다. 2차 LLM 리랭커는 지연이 커서 선택 기능으로 둡니다. [구조](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Overview-KO) · [측정 결과](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Evaluation-KO)
 
 ## 문서 안내
 
 | 페이지 | 내용 |
 | --- | --- |
 | [프로젝트 개요](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Overview-KO) | 문제, 구조, 데이터, 산출물 |
-| [평가와 관측](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Evaluation-KO) | 골든셋, L0~L4, 전후 성과, trace와 한계 |
+| [평가와 관측](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Evaluation-KO) | 골든셋, L0–L4, 전후 성과, trace와 한계 |
 | [PoC와 데모](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Demo-KO) | 영상, 스크린샷, 실제 챗봇 결과, 평가·Jaeger 화면 |
 | [변경 이력](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Changelog-KO) | 근거가 있는 프로젝트 진전 |
 | [로드맵](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Roadmap-KO) | 남은 오류와 후속 작업 |

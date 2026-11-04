@@ -2,11 +2,9 @@
 
 [홈](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Home-KO) · [English](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Demo) · [개요](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Overview-KO) · [평가](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Evaluation-KO)
 
-**실제 화면을 녹화한 96.1초 영상**입니다. 도입부(0~4초), FastAPI + Next.js 챗봇(4~48.7초), L1 평가 대시보드(48.7~68.2초), 별도 Jaeger 평가 trace(68.2~96.1초)를 차례로 보여 줍니다. 무음 영상이며 질문 준비·결과 확인은 1.5배속, 응답 대기는 2배속입니다. [MP4 열기·다운로드](https://raw.githubusercontent.com/wiki/addiescode-sj/KOSIS-ai-RAG/assets/rag-demo.mp4)
+**실제 화면을 녹화한 96.1초 영상**입니다. 도입부(0–4초), FastAPI + Next.js 챗봇(4–48.7초), L1 평가 대시보드(48.7–68.2초), 별도 Jaeger 평가 trace(68.2–96.1초)를 차례로 보여 줍니다. 무음 영상이며 질문 준비·결과 확인은 1.5배속, 응답 대기는 2배속입니다. [MP4 열기·다운로드](https://raw.githubusercontent.com/wiki/addiescode-sj/KOSIS-ai-RAG/assets/rag-demo.mp4)
 
-<video controls width="960" src="https://raw.githubusercontent.com/wiki/addiescode-sj/KOSIS-ai-RAG/assets/rag-demo.mp4"></video>
-
-위키에서 플레이어가 보이지 않으면 위의 MP4 링크로 영상을 여세요.
+GitHub Wiki에서는 영상이 페이지 안에서 재생되지 않을 수 있습니다. 위 MP4 링크를 열어 재생하거나 내려받으세요.
 
 ## 1. 챗봇 PoC
 

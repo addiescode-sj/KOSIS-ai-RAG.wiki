@@ -27,7 +27,7 @@
 | 메타데이터·Chroma 색인 | 2,364개 표의 ID와 출처를 유지해 검색 | [적재 가이드](https://github.com/addiescode-sj/KOSIS-ai-RAG/blob/master/plans/T2-01.md) |
 | `search_tables`와 순위화 경로 | 질문 조건에 맞는 후보 검색·재정렬 | [저장소](https://github.com/addiescode-sj/KOSIS-ai-RAG/tree/master/src/kosis_rag) |
 | FastAPI + Next.js 챗봇 PoC | 질문·진행 단계·추천 결과·출처 카드 표시 | [데모](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Demo-KO) · [백엔드](https://github.com/addiescode-sj/KOSIS-ai-RAG/tree/master/backend) · [프론트엔드](https://github.com/addiescode-sj/KOSIS-ai-RAG/tree/master/frontend) |
-| 골든셋과 L0~L4 채점기 | 메타데이터·검색·질의 이해·계산·종단간 동작 분리 측정 | [평가 안내](https://github.com/addiescode-sj/KOSIS-ai-RAG/blob/master/evals/README.md) |
+| 골든셋과 L0–L4 채점기 | 메타데이터·검색·질의 이해·계산·종단간 동작 분리 측정 | [평가 안내](https://github.com/addiescode-sj/KOSIS-ai-RAG/blob/master/evals/README.md) |
 | LangGraph + OTel + Jaeger | 질문 처리와 검색 실패 단계 추적 | [평가·관측 설명](https://raw.githubusercontent.com/wiki/addiescode-sj/KOSIS-ai-RAG/assets/project-presentation.pdf) |
 | [실전 2 발표 자료](https://raw.githubusercontent.com/wiki/addiescode-sj/KOSIS-ai-RAG/assets/project-presentation.pdf) | 프로젝트 설명과 보고된 성과를 담은 27장 자료 | [해석 조건](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Evaluation-KO) |
 
