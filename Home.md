@@ -12,15 +12,15 @@
 | --- | --- |
 | [Overview](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Overview) | Problem, architecture, data, and deliverables |
 | [Evaluation and observability](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Evaluation) | Golden sets, L0–L4, before/after results, traces, limitations |
-| [PoC and demo](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Demo) | Video, screenshots, actual chatbot behavior, evaluation dashboard, Jaeger |
+| [PoC and demo](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Demo) | Screenshots of the chatbot result, evaluation dashboard, and Jaeger trace |
 | [Changelog](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Changelog) | Evidence-backed project milestones |
 | [Roadmap](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Roadmap) | Open failures and next work |
 
 ## Results at a glance
 
-On the repeatedly used **89 answerable-question retrieval golden set**, Hit@5 progressed **50.6% → 60.7% → 65.2% → 68.5%** through embedding tuning, condition-aware score adjustment, and first-stage reranker tuning. The first two incremental gains had positive reported 95% confidence intervals; the final +3.4 percentage points did **not** clear zero. These figures are not the result of the separate video dashboard run. [Conditions, sources, and caveats](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Evaluation)
+On the repeatedly used **89 answerable-question retrieval golden set**, Hit@5 progressed **50.6% → 60.7% → 65.2% → 68.5%** through embedding tuning, condition-aware score adjustment, and first-stage reranker tuning. The first two incremental gains had positive reported 95% confidence intervals; the final +3.4 percentage points did **not** clear zero. These figures are not the result of the separate L1 dashboard run shown in the demo captures. [Conditions, sources, and caveats](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Evaluation)
 
-The chatbot demo shows a real limitation: for “share of people aged 65+,” it recommends an **elderly-household** table (`DT_1JC1723`), which does not directly measure that population share. The video documents the working interaction, not a correct answer to that question. [Watch and inspect the PoC](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Demo)
+The chatbot demo shows a real limitation: for “share of people aged 65+,” it recommends an **elderly-household** table (`DT_1JC1723`), which does not directly measure that population share. The captured result documents the source display, not a correct answer to that question. [Inspect the PoC](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Demo)
 
 Documentation snapshot: **2026-11-04**. This wiki publishes aggregate evidence and media, not private item-level evaluation data.
 

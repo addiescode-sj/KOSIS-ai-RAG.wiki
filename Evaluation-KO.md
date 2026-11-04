@@ -39,11 +39,11 @@
 
 ![L1 test 지표와 질문 유형별 차트](https://raw.githubusercontent.com/wiki/addiescode-sj/KOSIS-ai-RAG/assets/evaluation-dashboard.png)
 
-*별도 L1 test 실행 대시보드: Hit@1 33.3%, Hit@5 48.3%, MRR 0.389, SlotRecall@5 47.2%. 유형 차트는 정답 있는 60문항을 표시합니다. 위 개선 연쇄를 증명하는 화면은 아닙니다.* [평가 영상](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Demo-KO)
+*별도 L1 test 실행 대시보드: Hit@1 33.3%, Hit@5 48.3%, MRR 0.389, SlotRecall@5 47.2%. 유형 차트는 정답 있는 60문항을 표시합니다. 위 개선 연쇄를 증명하는 화면은 아닙니다.* [평가 캡처](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Demo-KO)
 
 ![retrieve span의 Tags를 펼친 Jaeger trace](https://raw.githubusercontent.com/wiki/addiescode-sj/KOSIS-ai-RAG/assets/jaeger-trace.png)
 
-*별도 Jaeger 평가 trace: span 6개, 213.58ms, `retrieve` Tags 표시. 위 L1 HTML 리포트의 trace가 아닙니다.* [관측 영상](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Demo-KO)
+*별도 Jaeger 평가 trace: span 6개, 213.58ms, `retrieve` Tags 표시. 위 L1 HTML 리포트의 trace가 아닙니다.* [관측 캡처](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Demo-KO)
 
 ## 해석의 한계
 
