@@ -14,7 +14,7 @@ GitHub Wiki에서는 영상이 페이지 안에서 재생되지 않을 수 있�
 
 ## 2. L1 통계표 검색 평가
 
-영상의 별도 test 실행 대시보드는 Hit@1 **33.3%**, Hit@5 **48.3%**, MRR **0.389**, SlotRecall@5 **47.2%**를 보여 줍니다. 질문 유형별 차트에서 답 있는 문항은 `n=60`입니다. 이 숫자를 별도의 89문항 미세조정 실험 결과와 혼용하지 않습니다. [평가 방식](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Evaluation-KO)
+영상의 별도 test 실행 대시보드는 Hit@1 **33.3%**, Hit@5 **48.3%**, MRR **0.389**, SlotRecall@5 47.2%를 보여 줍니다. 질문 유형별 차트에서 답 있는 문항은 `n=60`입니다. 이 숫자를 별도의 89문항 미세조정 실험 결과와 혼용하지 않습니다. [평가 방식](https://github.com/addiescode-sj/KOSIS-ai-RAG/wiki/Evaluation-KO)
 
 ![L1 평가 지표와 유형별 차트](https://raw.githubusercontent.com/wiki/addiescode-sj/KOSIS-ai-RAG/assets/evaluation-dashboard.png)
 
